@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Purr & Pour</title>
+        <meta name="author" content="Jessica Janiszewski">
+        <meta name="description" content="Final project for GIT-417/GIT-519: Advanced Web Markup and Scripting. This is a simple, single-page website for a fictional cat cafe called Purr and Pour.">
+
+        <!-- Favicon -->
+        <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poller+One&display=swap" rel="stylesheet">
+
+        <!-- Stylesheet and Scripts -->
+        <link href="styles.css" rel="stylesheet">
+        <script src="scripts.js" defer></script>
+    </head>
+
+    <body id="top">
+        <a href="#about" id="skip">Skip to Main Content</a>
+        <header>
+            <a href="#" aria-label="Visit Purr & Pour home page">
+                <img src="images/logo.png" alt="" width="100">
+            </a>
+            <h1>Purr & Pour</h1>
+            <nav aria-label="Main Navigation">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#cats">Meet the Cats</a></li>
+                    <li><a href="#guessing-game">Number Guess</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button aria-label="Toggle site to dark mode" id="mode-toggle">
+                    <img src="images/dark-mode.png" alt="" width="35" class="" id="dark">
+                    <img src="images/light-mode.png" alt="" width="35" class="currentMode" id="light">
+                </button>
+            </nav>
+        </header>
+
+        <main>
+            <img src="images/hero-image.jpg" alt="" style="width:100%; height:auto;">
+            <section id="about" class="content">
+                <h2>Raise your glasses and get ready to swing!</h2>
+                <p>Purr & Pour Cat Café and Wine Bar welcomes you to join the party. Our café whispers elegance, indulgence, and just a dash of mischief. Delight in the moment, sipping your favorite drinks in the company of our fancy felines. For our older guests, enjoy a selection of local wine and beer on our menu.</p>
+                <p>If you can't get enough of our kitties, we have good news! Each of our friends are available for adoption at our café. We partner with our local shelters so these lovable cats find their furrever homes. Proceeds from the café help support vaccination and spay/neuter programs for feral and at-risk cats in the community. Reservations are highly recommended as they are the only way to guarantee your spot; walk-ins are welcome based on availability.</p>
+            </section>
+
+            <div id="cats-div" class="block">
+                <section id="cats" class="content">
+                    <h2>Meet the Cats</h2>
+                    <p>Looking to adopt? Each of our rescue cats stays with us until they find a loving home. Whether you fall in love at first sight or need a few visits to meet your match, we're here to help you find your perfect feline soulmate. Click a name below to learn more about our esteemed four-legged friends.</p>
+
+                    <ul id="cat-control" aria-label="Click on the cat's name to learn more about them">
+                        <li>
+                            <button id="b0" class="currentCatBtn">Barnaby</button>
+                        </li>
+                        <li>
+                            <button id="b1" class="">Robert</button>
+                        </li>
+                        <li>
+                            <button id="b2" class="">Majesty</button>
+                        </li>
+                        <li>
+                            <button id="b3" class="">Oscar</button>
+                        </li>
+                        <li>
+                            <button id="b4" class="">Emilie</button>
+                        </li>
+                    </ul>
+
+                    <section id="barnaby" class="currentProfile">
+                        <h3>Barnaby</h3>
+                        <img src="images/barnaby.jpg" alt="A tabby brown and white cat with green eyes wearing a bow tie" width="400">
+                        <h4>Quick Facts</h4>
+                            <ul>
+                                <li>Age: 6 years</li>
+                                <li>Sex: Male</li>
+                                <li>Good with other cats, dogs, and children.</li>
+                            </ul>
+                        <h4>Why You'll Love Him</h4>
+                        <p>Barnaby brings sunshine to any room with his playful spirit and gentle affection. If you're looking for a sweet little companion who will follow you around, brighten your day, and always be ready for cuddles, Barnaby is the perfect addition to your family.</p>
+                    </section>
+
+                    <section id="robert" class="hiddenProfile">
+                        <h3>Robert</h3>
+                        <img src="images/robert.jpg" alt="A shorthair black cat wearing a bow tie" width="400">
+                        <h4>Quick Facts</h4>
+                            <ul>
+                                <li>Age: Senior (10 years)</li>
+                                <li>Sex: Male</li>
+                                <li>Best as an only pet. Prefers no cats, dogs, or small children.</li>
+                            </ul>
+                        <h4>Why You'll Love Him</h4>
+                        <p>If you're searching for a calm, snuggly, deeply devoted companion, Robert is your perfect match. He brings peace, warmth, and endless love to any home. Senior cats have so much to give, and Robert is ready to spend his golden years loved, cherished, and safe.</p>
+                    </section>
+
+                    <section id="majesty" class="hiddenProfile">
+                        <h3>Majesty</h3>
+                        <img src="images/majesty.jpg" alt="A beige and white ragdoll cat with blue eyes" width="400">
+                        <h4>Quick Facts</h4>
+                        <ul>
+                            <li>Age: 8 years</li>
+                            <li>Sex: Female</li>
+                            <li>Good with adults and older children.</li>
+                        </ul>
+                        <h4>Why You'll Love Her</h4>
+                        <p>Majesty is a charming and affectionate cat who just wants someone to see her for the wonderful companion she is. She will reward the family who chooses her with sweetness, loyalty, and gratitude every single day.</p>
+                    </section>
+
+                    <section id="oscar" class="hiddenProfile">
+                        <h3>Oscar</h3>
+                        <img src="images/oscar.jpg" alt="A tabby cat wearing a red bow tie collar" width="400">
+                        <h4>Quick Facts</h4>
+                        <ul>
+                            <li>Age: 2 years</li>
+                            <li>Sex: Male</li>
+                            <li>Good with other cats and children. Not good with dogs.</li>
+                        </ul>
+                        <h4>Why You'll Love Him</h4>
+                        <p>Oscar is the perfect companion for families who want a gentle, loving, and playful cat who builds trust slowly and meaningfully. Once he's comfortable, he becomes incredibly affectionate and interactive; especially with kids.</p>
+                    </section>
+
+                    <section id="emilie" class="hiddenProfile">
+                        <h3>Emilie</h3>
+                        <img src="images/emilie.jpg" alt="A ragdoll kitten with blue eyes wearing a frilly red collar" width="400">
+                        <h4>Quick Facts</h4>
+                        <ul>
+                            <li>Age: 7 months</li>
+                            <li>Sex: Female</li>
+                            <li>Good with other cats, dogs, and children.</li>
+                        </ul>
+                        <h4>Why You'll Love Her</h4>
+                        <p>Emilie brings a bright, joyful energy to every room. She's the perfect blend of playful and cuddly. If you're looking for a warm, affectionate companion, Emilie will fill your days with sweetness.</p>
+                    </section>
+                </section>
+
+                <!-- Back to Top -->
+                <a href="#top" class="backToTop" aria-label="Back to Top of Page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-arrow-big-up"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v7a2 2 0 0 0 2 2h4l.15 -.005a2 2 0 0 0 1.85 -1.995l-.001 -7h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z" /></svg>
+                </a>
+            </div>
+
+            <!-- Guessing game -->
+            <div id="guessing-game" class="block">
+                <section id="game" class="content">
+                    <h2>Play &amp; Win!</h2>
+                    <p>Enter a number between 1 and 10 in the box below and click the button to play. If your guess matches our secret number, you win a $25 gift card for our café!</p>
+                    <form>
+                        <label for="numGuess">Enter a Number Between 1 and 10:</label>
+                        <span id="game-message" class="message"></span>
+                        <input type="number" name="numGuess" id="numGuess" min="1" max="10">
+                        <input type="submit" name="submitGuess" id="submitGuess" value="Play the Game!">
+                    </form>
+                    <section id="gameDisplay">
+                        <h3>Guess a Number!</h3>
+                        <ul id="gameOutput">
+                            <li id="userNum"><span>-</span>Your Guess</li>
+                            <li id="randomNum"><span>-</span>Winning Number</li>
+                        </ul>
+                        <p id="gameMsg">Enter a number and try your luck!</p>
+                    </section>
+                </section>
+                <!-- Back to Top -->
+                <a href="#top" class="backToTop" aria-label="Back to Top of Page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-arrow-big-up"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v7a2 2 0 0 0 2 2h4l.15 -.005a2 2 0 0 0 1.85 -1.995l-.001 -7h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z" /></svg>
+                </a>
+            </div>
+
+            <!-- Contact form -->
+            <div id="contact-div" class="block">
+                <section id="connect">
+                    <h2>Connect with Us</h2>
+                    <div id="contact" class="content">
+                        <form id="contactForm" action="https://wp.zybooks.com/form-viewer.php" method="POST" target="_blank">
+                            <label for="fName">Full Name (First and Last) <span class="required">*</span></label>
+                            <input type="text" name="fName" id="fName">
+                            <span id="fNameError" class="hide">Please enter your first and last name.</span>
+        
+                            <label for="email">Email <span class="required" id="emailReq">*</span></label>
+                            <input type="email" name="email" id="email">
+                            <span id="emailError" class="hide">Please enter a valid email.</span>
+        
+                            <label for="phone">Phone <span class="required" id="telReq">*</span></label>
+                            <input type="tel" name="phone" id="phone">
+                            <span id="telError" class="hide">Please enter a valid phone number.</span>
+        
+                            <fieldset>
+                                <legend>Preferred Contact Method <span class="required">*</span></legend>
+        
+                                <input type="radio" name="contact-pref" id="pref-email" value="Email" required checked>
+                                <label for="pref-email">Email</label>
+        
+                                <input type="radio" name="contact-pref" id="pref-phone" value="Phone">
+                                <label for="pref-phone">Phone</label>
+                            </fieldset>
+        
+                            <label for="comments">Comments <span class="required">*</span></label>
+                            <textarea name="comments" id="comments"></textarea>
+                            <span id="commentError" class="hide">Please leave a comment.</span>
+        
+                            <input type="submit" name="submit-form" id="submit-form" value="Submit">
+                        </form>
+                    </div>
+                </section>
+                <!-- Back to Top -->
+                <a href="#top" class="backToTop" aria-label="Back to Top of Page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-arrow-big-up"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10.586 3l-6.586 6.586a2 2 0 0 0 -.434 2.18l.068 .145a2 2 0 0 0 1.78 1.089h2.586v7a2 2 0 0 0 2 2h4l.15 -.005a2 2 0 0 0 1.85 -1.995l-.001 -7h2.587a2 2 0 0 0 1.414 -3.414l-6.586 -6.586a2 2 0 0 0 -2.828 0z" /></svg>
+                </a>
+            </div>
+
+            <!-- Popup window  -->
+            <div id="popup-background" class="hide">
+                <!-- Successful form submission -->
+                <section id="formSubmit" class="hide">
+                    <button id="close-window" tabindex="0" aria-label="Close the popup window">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                            <path d="M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z"/>
+                        </svg>
+                    </button>
+                    <h2>Thank you for your submission!</h2>
+                    <ul id="form-output">
+
+                    </ul>
+                    <p>We'll get back to you in 2-3 business days!</p>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>Copyright &copy; 2025 - Jessica Janiszewski</p>
+        </footer>
+    </body>
+</html>
